@@ -2,7 +2,8 @@
 
 A single-page tool that helps people applying to run events at British Science Festival 2027 in Greater Manchester find relevant expertise across the three partner universities — the University of Manchester, Manchester Metropolitan University and the University of Salford — and build a cross-city partnership into their application.
 
-- Browse a metro-style map of 12 shared themes, or search and filter by university and type
+- Play "Find your people": pick themes on the map, deal a deck of expert cards, match or pass, and score points for a crew spanning all three universities
+- Or browse the full directory: search and filter by theme, university and type
 - Shortlist centres, facilities and academics, note each one's role, and copy a partner statement
 - Jump into each university's own researcher directories for anything not in the curated set
 
